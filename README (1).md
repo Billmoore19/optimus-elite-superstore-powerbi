@@ -58,6 +58,6 @@ An interactive two-page Power BI dashboard and presentation analysing four years
 
 ## Files
 - `dashboard_overview.png`, `dashboard_details.png` — dashboard screenshots
-- `<your presentation file name>` — project presentation
+- `<OPTIMUS-ELITE_SUPERSTOREE.pptx>` — project presentation
 
 The Power BI file and dataset aren't included in this repository for data-privacy reasons. They're available on request.
